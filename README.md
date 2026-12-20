@@ -1,6 +1,6 @@
 # ODCTFBS
 
-ODCTFBS combines omni-dimensional dynamic convolution (ODConv) and CubeMLP to predict binding sites for multiple plant transcription factors (TFs) from DNA sequences and 14 DNA shape features.
+ODCTFBS predicts binding sites for multiple plant transcription factors (TFs). It applies omni-dimensional dynamic convolution (ODConv) to DNA sequences and standard convolution to 14 DNA shape features, then fuses both representations with CubeMLP.
 
 [![ODCTFBS architecture showing the sequence and DNA shape branches, CubeMLP fusion and TF-specific outputs](docs/figures/figure-1.png)](docs/figures/figure-1.png)
 
